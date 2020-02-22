@@ -209,7 +209,7 @@ class Settings extends Model
 | `input` | Displays an HTML `<input>`. Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Input) |
 | `checkbox` | Displays an HTML checkbox `<input[type="checkbox"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Checkbox) |
 | `radio` | Displays an HTML radio group `<input[type="radio"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio) |
-| `select` | Displays an HTML select `<select>`. | |
+| `select` | Displays an HTML select `<select>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select) |
 | `choose` | Displays a choose input (based on images, dashicons or font awesome). | |
 | `datepicker` | Displays a datepicker. | |
 | `pages` | Displays a dropdown with all WordPress pages listed. | |
