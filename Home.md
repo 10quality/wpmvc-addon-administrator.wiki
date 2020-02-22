@@ -9,3 +9,4 @@ The add-on will allow you to maintain and generate settings pages from custom se
   * [Add to menu](https://github.com/10quality/wpmvc-addon-administrator/wiki/Add-to-menu)
   * [Tabs and fields](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields)
     * [Sections and separators](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close)
+    * [Callback](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Callback)
