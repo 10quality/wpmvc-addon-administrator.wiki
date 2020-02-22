@@ -1,5 +1,13 @@
 Tabs and fields should be added using the `tabs` array property inside the `init()` method of the [Settings Models](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model).
 
+## Content
+
+* [Tabs](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields#tabs)
+  * [Options](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields#tab-options)
+* [Fields](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields#fields)
+  * [Options](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields#field-options)
+  * [Types/Controls](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields#field-types-controls-list)
+
 ## Tabs
 ![Settings tabs](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-administrator-wordpress-tabs.jpg)
 
@@ -167,3 +175,18 @@ class Settings extends Model
 ```
 
 ### Field types (controls list)
+
+| Type | Description | Documentation |
+| --- | --- | --- |
+| `section_open` | Opens a fieldset (field section) wrapper. | |
+| `section_close` | Closes an opened fieldset (field section) wrapper. | |
+| `section_separator` | Displays a line between fieldsets (field sections). | |
+| `callback` | Calls to a custom callback, useful to render custom HTML. | |
+| `input` | Displays an HTML `<input>`. Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. | |
+| `checkbox` | Displays an HTML checkbox `<input[type="checkbox"]>`. | |
+| `radio` | Displays an HTML radio group `<input[type="radio"]>`. | |
+| `select` | Displays an HTML select `<select>`. | |
+| `choose` | Displays a choose input (based on images, dashicons or font awesome). | |
+| `datepicker` | Displays a datepicker. | |
+| `pages` | Displays a dropdown with all WordPress pages listed. | |
+| `media` | Calls to Media Uploader / Media library to select media files. | |
