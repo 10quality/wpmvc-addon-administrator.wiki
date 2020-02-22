@@ -39,3 +39,21 @@ class Settings extends Model
 ```
 
 **NOTE**: All these menu options are optional.
+
+## Change menu ID
+
+By default, the menu ID is the model ID, this can be changed with the property `page_slug` inside the `init()` method, for example:
+```php
+// Name space and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        $this->page_slug = 'new_page_id';
+        $this->menu = [...];
+    }
+}
+```
