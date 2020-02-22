@@ -16,7 +16,7 @@ class Settings extends Model
         $this->tabs = [
             'tab_id' => [...],
             'tab_id2' => [...],
-            ...
+            // Other tabs...
         ];
         $this->default_tab = 'tab_id';
     }
@@ -63,10 +63,10 @@ class Settings extends Model
             'tab_id' => [
 
                 // The tab title to display in the tab nav menu and tab section title.
-                'title' => __( 'Tab #1' ),
+                'title' => __( 'Tab #1', 'my-domain' ),
 
                 // Optional tab description. Default: null
-                'description' => __( 'Tab description' ),
+                'description' => __( 'Tab description', 'my-domain' ),
 
                 // Font Awesome v4 icon. Default: null
                 'icon' => 'fa-star',
@@ -91,3 +91,79 @@ class Settings extends Model
 
 ## Fields
 ![Fields](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-administrator-wordpress-settings.jpg)
+
+Fields are defined inside each tab array, for example:
+```php
+// Namespace and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        // Other properties...
+
+        $this->tabs = [
+            'tab_id' => [
+                'fields' => [
+                    'field_id' => [...],
+                    'field_id2' => [...],
+                    'custom_id' => [...],
+                    // Other fields...
+                ],
+            ],
+        ];
+    }
+}
+```
+
+Each `field_id` must be unique, they are key to identify a field and to make the settings function properly. Fields are displayed in the order in which they are defined, in the example above, `field_id` will the display first, `field_id2` second and `custom_id` third.
+
+### Field options
+
+The following are the generic field options that can be configured:
+```php
+// Namespace and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        // Other properties...
+
+        $this->tabs = [
+            'tab_id' => [
+                'fields' => [
+
+                    'field_id' => [
+                        
+                        // The type of control that will handle the field. Default: input(text)
+                        'type' => 'input',
+
+                        // Field title to display. Default: field_id
+                        'title' => __( 'Field title', 'my-domain' ),
+
+                        // Optional field description to display. Default: Null
+                        'description' => __( 'Field description', 'my-domain' ),
+
+                        // Default value when rendering the form: Default: null
+                        'default' => null,
+
+                        // Control options. Default: Empty
+                        // The options vary depending on the control selected for the field.
+                        'control' => [],
+
+                    ],
+
+                    // Other fields...
+                ],
+            ],
+        ];
+    }
+}
+```
+
+### Field types (controls list)
