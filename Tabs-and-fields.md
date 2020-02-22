@@ -211,6 +211,6 @@ class Settings extends Model
 | `radio` | Displays an HTML radio group `<input[type="radio"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio) |
 | `select` | Displays an HTML select `<select>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select) |
 | `choose` | Displays a choose input (based on images, dashicons or font awesome). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose) |
-| `datepicker` | Displays a datepicker. | |
+| `datepicker` | Displays a datepicker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker) |
 | `pages` | Displays a dropdown with all WordPress pages listed. | |
 | `media` | Calls to Media Uploader / Media library to select media files. | |
