@@ -157,8 +157,30 @@ class Settings extends Model
                         // Optional field description to display. Default: Null
                         'description' => __( 'Field description', 'my-domain' ),
 
-                        // Default value when rendering the form: Default: null
+                        // Default value when rendering the form. Default: null
                         'default' => null,
+
+                        // Indicates where to store the value for this field.
+                        // By default, all field data is stored under the settings model,
+                        // which uses only one database record.
+                        // If the storage is set to option, this field_id + its value will
+                        // be stored individually, allowing it to be used easily in queries. Default: null
+                        'storage' => 'option',
+
+                        // Sanitization callback to use, if set to true, it will use the
+                        // the sanitization set by WPMVC\Request, if set to false,
+                        // no sanitization is applied. This accepts a callable. Default: true
+                        'sanitize_callback' => 'my_custom_sanitize_callable',
+
+                        // Validation callback used to deterimine if the value submitted is valid.
+                        // This only accepts a callable and must return a bool. Default: null
+                        'validate_callback' => function( $value, $model ) {
+                            return strpos( $value, 'https' ) === 0;
+                        },
+
+                        // Custom validation error message. "%s" will be replaced with
+                        // the field's title. Default: null
+                        'validate_message' => __( '%s must be a secured URL.' ),
 
                         // Control options. Default: Empty
                         // The options vary depending on the control selected for the field.
@@ -174,6 +196,8 @@ class Settings extends Model
 }
 ```
 
+**NOTE:** The field options are optional, you don't need to configure all of them if you don't plan to use them.
+
 ### Field types (controls list)
 
 | Type | Description | Documentation |
@@ -182,7 +206,7 @@ class Settings extends Model
 | `section_close` | Closes an opened fieldset (field section) wrapper. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close) |
 | `section_separator` | Displays a line between fieldsets (field sections). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close#separator) |
 | `callback` | Calls to a custom callback, useful to render custom HTML. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Callback) |
-| `input` | Displays an HTML `<input>`. Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. | |
+| `input` | Displays an HTML `<input>`. Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Input) |
 | `checkbox` | Displays an HTML checkbox `<input[type="checkbox"]>`. | |
 | `radio` | Displays an HTML radio group `<input[type="radio"]>`. | |
 | `select` | Displays an HTML select `<select>`. | |
