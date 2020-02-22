@@ -21,3 +21,4 @@ The add-on will allow you to maintain and generate settings pages from custom se
   * [Save/Update](https://github.com/10quality/wpmvc-addon-administrator/wiki/Save)
   * [Usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Usage)
 * [Custom Controls](https://github.com/10quality/wpmvc-addon-administrator/wiki/Custom-Control)
+* [Hooks](https://github.com/10quality/wpmvc-addon-administrator/wiki/Hooks)
