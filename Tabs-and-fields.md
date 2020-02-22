@@ -208,7 +208,7 @@ class Settings extends Model
 | `callback` | Calls to a custom callback, useful to render custom HTML. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Callback) |
 | `input` | Displays an HTML `<input>`. Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Input) |
 | `checkbox` | Displays an HTML checkbox `<input[type="checkbox"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Checkbox) |
-| `radio` | Displays an HTML radio group `<input[type="radio"]>`. | |
+| `radio` | Displays an HTML radio group `<input[type="radio"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio) |
 | `select` | Displays an HTML select `<select>`. | |
 | `choose` | Displays a choose input (based on images, dashicons or font awesome). | |
 | `datepicker` | Displays a datepicker. | |
