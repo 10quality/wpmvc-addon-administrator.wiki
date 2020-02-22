@@ -1,3 +1,7 @@
 This is an Add-On for the [WordPress MVC](https://www.wordpress-mvc.com/) framework.
 
 The add-on will allow you to maintain and generate settings pages from custom settings models that are based on [Option Models](https://www.wordpress-mvc.com/v1/models/option-models/).
+
+## Content
+
+* [Install & Setup](https://github.com/10quality/wpmvc-addon-administrator/wiki/Install)
