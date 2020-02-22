@@ -212,5 +212,5 @@ class Settings extends Model
 | `select` | Displays an HTML select `<select>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select) |
 | `choose` | Displays a choose input (based on images, dashicons or font awesome). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose) |
 | `datepicker` | Displays a datepicker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker) |
-| `pages` | Displays a dropdown with all WordPress pages listed. | |
+| `pages` | Displays a dropdown with all WordPress pages listed. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages) |
 | `media` | Calls to Media Uploader / Media library to select media files. | |
