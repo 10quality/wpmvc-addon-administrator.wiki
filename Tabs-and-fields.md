@@ -1,6 +1,7 @@
 Tabs and fields should be added using the `tabs` array property inside the `init()` method of the [Settings Models](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model).
 
 ## Tabs
+![Settings tabs](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-administrator-wordpress-tabs.jpg)
 
 Use the `tabs` property to add multiple tabs:
 ```php
