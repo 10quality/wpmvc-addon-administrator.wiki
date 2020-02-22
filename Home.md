@@ -13,3 +13,4 @@ The add-on will allow you to maintain and generate settings pages from custom se
     * [Input](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Input)
     * [Checkbox](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Checkbox)
     * [Radio](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio)
+    * [Select](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select)
