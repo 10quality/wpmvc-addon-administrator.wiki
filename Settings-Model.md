@@ -6,7 +6,7 @@ A setting model is an extension of the [Option Model](https://www.wordpress-mvc.
 
 * [Create option model](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model#create-a-new-option-model)
 * [Convert to settings model](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model#convert-to-a-settings-model)
-* [Register settings model]
+* [Register settings model](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model#register-a-settings-model)
 
 ## Create a new Option model
 
