@@ -2,8 +2,6 @@ Control used as a [field type](https://github.com/10quality/wpmvc-addon-administ
 
 ![Pages](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-administrator-wordpress-control-pages.jpg)
 
-**Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers.** [See list](https://www.w3schools.com/html/html_form_input_types.asp)
-
 ## Usage
 
 ```php
