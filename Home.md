@@ -5,3 +5,4 @@ The add-on will allow you to maintain and generate settings pages from custom se
 ## Content
 
 * [Install & Setup](https://github.com/10quality/wpmvc-addon-administrator/wiki/Install)
+* [Settings Model](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model)
