@@ -167,6 +167,10 @@ class Settings extends Model
                         // be stored individually, allowing it to be used easily in queries. Default: null
                         'storage' => 'option',
 
+                        // Indicates if option should be autoloaded by WordPress.
+                        // Only applies if storage is set to "options". Default: true
+                        'autoload' => false,
+
                         // Sanitization callback to use, if set to true, it will use the
                         // the sanitization set by WPMVC\Request, if set to false,
                         // no sanitization is applied. This accepts a callable. Default: true
