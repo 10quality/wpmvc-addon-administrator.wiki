@@ -148,7 +148,8 @@ class Settings extends Model
 
                     'field_id' => [
                         
-                        // The type of control that will handle the field. Default: input(text)
+                        // The type of control that will handle the field.
+                        // Default: input(text)
                         'type' => 'input',
 
                         // Field title to display. Default: field_id
@@ -164,20 +165,26 @@ class Settings extends Model
                         // By default, all field data is stored under the settings model,
                         // which uses only one database record.
                         // If the storage is set to option, this field_id + its value will
-                        // be stored individually, allowing it to be used easily in queries. Default: null
+                        // be stored individually, allowing it to be used easily in queries.
+                        // Default: null
                         'storage' => 'option',
 
                         // Indicates if option should be autoloaded by WordPress.
                         // Only applies if storage is set to "options". Default: true
                         'autoload' => false,
 
+                        // Additional css classes.
+                        // Default: null
+                        'class' => ['my-css-class'],
+
                         // Sanitization callback to use, if set to true, it will use the
                         // the sanitization set by WPMVC\Request, if set to false,
                         // no sanitization is applied. This accepts a callable. Default: true
                         'sanitize_callback' => 'my_custom_sanitize_callable',
 
-                        // Validation callback used to deterimine if the value submitted is valid.
-                        // This only accepts a callable and must return a bool. Default: null
+                        // Validation callback used to deterimine if the value submitted
+                        // is valid. This only accepts a callable and must return a bool.
+                        // Default: null
                         'validate_callback' => function( $value, $model ) {
                             return strpos( $value, 'https' ) === 0;
                         },
