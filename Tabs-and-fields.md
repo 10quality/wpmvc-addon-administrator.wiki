@@ -180,8 +180,8 @@ class Settings extends Model
 | --- | --- | --- |
 | `section_open` | Opens a fieldset (field section) wrapper. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close) |
 | `section_close` | Closes an opened fieldset (field section) wrapper. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close) |
-| `section_separator` | Displays a line between fieldsets (field sections). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close) |
-| `callback` | Calls to a custom callback, useful to render custom HTML. | |
+| `section_separator` | Displays a line between fieldsets (field sections). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close#separator) |
+| `callback` | Calls to a custom callback, useful to render custom HTML. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Callback) |
 | `input` | Displays an HTML `<input>`. Supports all input types: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. | |
 | `checkbox` | Displays an HTML checkbox `<input[type="checkbox"]>`. | |
 | `radio` | Displays an HTML radio group `<input[type="radio"]>`. | |
