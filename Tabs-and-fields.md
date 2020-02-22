@@ -88,3 +88,6 @@ class Settings extends Model
     }
 }
 ```
+
+## Fields
+![Fields](https://www.wordpress-mvc.com/wp-content/uploads/2020/02/wpmvc-administrator-wordpress-settings.jpg)
