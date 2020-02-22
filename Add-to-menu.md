@@ -6,7 +6,7 @@ The model will be added by default to the menu root if the conditions above are 
 
 Edit the `menu` array inside the model's `init()` method to change where and how the model should be displayed within the menu hierarchy, for example:
 ```php
-// Name space and use statement...
+// Namespace and use statement...
 
 class Settings extends Model
 {
@@ -44,7 +44,7 @@ class Settings extends Model
 
 By default, the menu ID is the model ID, this can be changed with the property `page_slug` inside the `init()` method, for example:
 ```php
-// Name space and use statement...
+// Namespace and use statement...
 
 class Settings extends Model
 {
