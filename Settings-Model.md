@@ -2,6 +2,12 @@ Settings are managed in a settings model, this model will also auto-generate adm
 
 A setting model is an extension of the [Option Model](https://www.wordpress-mvc.com/v1/models/option-models/); a project can hold multiple settings models if needed.
 
+## Content
+
+* [Create option model](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model#create-a-new-option-model)
+* [Convert to settings model](https://github.com/10quality/wpmvc-addon-administrator/wiki/Settings-Model#convert-to-a-settings-model)
+* [Register settings model]
+
 ## Create a new Option model
 
 Since this is basically an [Option Model](https://www.wordpress-mvc.com/v1/models/option-models/), the model can be created using the following [WordPress MVC](https://www.wordpress-mvc.com) command:
@@ -70,7 +76,6 @@ class Settings extends Model
 ## Basic properties
 
 Inside the `init()` method add a title and a description (optional) to your settings, in example:
-
 ```php
 // Name space and use statement...
 
@@ -84,4 +89,16 @@ class Settings extends Model
         $this->description= __( 'My App plugin configuration and settings.', 'my-domain' );
     }
 }
+```
+
+## Register a settings model
+
+To enable settings page rendering and management, each created settings model needs to be registered into the Add-on, use the following filter hook to do so:
+```php
+use [Namespace]\Models\Settings;
+
+add_filter( 'administrator_models', function( $models ) {
+    $models[Settings::ID] = Settings::class;
+    return $models;
+} );
 ```
