@@ -66,3 +66,22 @@ class Settings extends Model
     }
 }
 ```
+
+## Basic properties
+
+Inside the `init()` method add a title and a description (optional) to your settings, in example:
+
+```php
+// Name space and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        $this->title = __( 'My App Settings', 'my-domain' );
+        $this->description= __( 'My App plugin configuration and settings.', 'my-domain' );
+    }
+}
+```
