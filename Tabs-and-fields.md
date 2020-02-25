@@ -225,3 +225,5 @@ class Settings extends Model
 | `datepicker` | Displays a datepicker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker) |
 | `pages` | Displays a dropdown with all WordPress pages listed. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages) |
 | `media` | Calls to Media Uploader / Media library to select media files. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Media) |
+| `textarea` | Displays a HTML textarea`<textarea>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Textarea) |
+| `editor` | Displays a text editor based on `wp_editor()`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Editor) |
