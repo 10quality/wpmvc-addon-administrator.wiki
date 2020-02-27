@@ -129,8 +129,8 @@ Custom indexes can later be used in code like this:
 $settings = Settings::instance();
 
 // Access data using custom index
-echo( $settings->resolution_size['hd'] );
-echo( $settings->resolution_size['4k'] );
+echo $settings->resolution_size['hd'];
+echo $settings->resolution_size['4k'];
 ```
 
 ### Remove repeated item
