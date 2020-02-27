@@ -4,6 +4,7 @@
   * [Tabs and fields](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields)
     * [Sections and separators](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Section-Open-Close)
     * [Callback](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Callback)
+    * [Repeater](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Repeater)
     * [Input](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Input)
     * [Checkbox](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Checkbox)
     * [Radio](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio)
