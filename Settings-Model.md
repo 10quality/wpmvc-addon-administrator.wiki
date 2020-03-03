@@ -112,7 +112,29 @@ class Settings extends Model
 
 ## Register a settings model
 
-To enable settings page rendering and management, each created settings model needs to be registered into the Add-on, use the following filter hook to do so:
+To enable settings page rendering and management, each created settings model needs to be registered into the Add-on. There are 2 ways to register models:
+1. Register via the config file
+2. Register via filter hook
+
+### Register via the config file
+
+In the `[project folder]/app/Config/app.php` file, the following configuration must be added:
+```php
+    'administrator_models' => [
+        '[model_id]' => '[Namespace]\Models\[Model]',
+    ],
+```
+
+`[model_id]` must be replaced with a model ID, `[Namspace]` with a project namespace and `[Model]` with a settings model class name, like in the next example:
+```php
+    'administrator_models' => [
+        'myapp_settings' => 'MyNamespace\Models\Settings',
+    ],
+```
+
+### Register via filter hook
+
+Use the following filter hook to do so:
 ```php
 use [Namespace]\Models\Settings;
 
