@@ -197,6 +197,11 @@ class Settings extends Model
                         // The options vary depending on the control selected for the field.
                         'control' => [],
 
+                        // Allows to hide/show the field based on conditions.
+                        // See the documentation article for this.
+                        'show_if' => [...],
+                        'hide_if' => [...],
+
                     ],
 
                     // Other fields...
