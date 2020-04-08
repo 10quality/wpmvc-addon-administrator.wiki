@@ -1,0 +1,272 @@
+Control used as a [field type](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields#field-options) to display a [Select2](https://select2.org/) control (`<select>`).
+
+
+
+## Content
+
+ * [Options]()
+ * [Single usage]()
+ * [Multiple usage]()
+ * [Remote usage]()
+
+## Options
+
+### Control options
+
+| Control | Data type | Description |
+| --- | --- | --- |
+| `wide` | `bool` | Flag that indicates if the input should display wider or small. Default: `false` |
+| `add_empty` | `bool` | Flag that indicates if an empty option should be added. Default: `false` |
+| `empty_label` | `string` | Empty option label. Default: `` |
+| `attributes` | `array` | HTML attributes listed as an array. jQuery UI Datepicker options can be set as a `data` attribute. |
+
+### Supported HTML attributes
+
+| Attribute| Data type | Description |
+| --- | --- | --- |
+| `placeholder` | `string` | String to display as input placeholder. Default: `` |
+| `multiple` | `bool` | Flag that indicates if supports multiple selection. Default: `false` |
+| `data-allow-clear` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-tags` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-select-on-close` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-scroll-after-select` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-min-input-length` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-max-input-length` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-max-selection-length` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-min-results-search` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `0` |
+| `data-container-class` | `int` | See select2 [configuration options](https://select2.org/configuration/options-api). Default: `` |
+| `data-ajax` | `string` | Remote data source URL. See select2 [ajax options](https://select2.org/data-sources/ajax). Default: `` |
+| `data-ajax-data-type` | `string` | See select2 [ajax options](https://select2.org/data-sources/ajax). Default: `json` |
+| `data-ajax-delay` | `int` | See select2 [ajax options](https://select2.org/data-sources/ajax). Default: `` |
+| `data-ajax-cache` | `int` | See select2 [ajax options](https://select2.org/data-sources/ajax). Default: `` |
+| `data-ajax-request` | `string` | Name of a `window` JS function that will process the request sent to the server. See select2 [ajax options](https://select2.org/data-sources/ajax) `ajax.data`. Default: *Custom addon function* |
+| `data-ajax-results` | `string` | Name of a `window` JS function that will process the results received from the server. See select2 [ajax options](https://select2.org/data-sources/ajax) `ajax.processResults`. Default: *Custom addon function* |
+ustom addon function* |
+| `data-template-results` | `string` | Name of a `window` JS function that will format the results. See select2 [configuration options](https://select2.org/configuration/options-api) `templateResult`. Default: `` |
+| `data-template-selection` | `string` | Name of a `window` JS function that will format the selection. See select2 [configuration options](https://select2.org/configuration/options-api) `templateSelection`. Default: `` |
+| `data-sorter` | `string` | Name of a `window` JS function that will sort results. See select2 [configuration options](https://select2.org/configuration/options-api) `sorter`. Default: `` |
+| `data-tokenizer` | `string` | Name of a `window` JS function that will tokenize. See select2 [configuration options](https://select2.org/configuration/options-api) `tokenizer`. Default: `` |
+| `data-init-selection` | `string` | Name of a `window` JS function that will process the initial selection. See select2 [configuration options](https://select2.org/configuration/options-api) `initSelection`. Default: `` |
+| `data-matcher` | `string` | Name of a `window` JS function that will match results. See select2 [configuration options](https://select2.org/configuration/options-api) `matcher`. Default: `` |
+
+***
+
+## Single usage
+
+```php
+// Namespace and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        // Other properties...
+
+        $this->tabs = [
+            'tab_id' => [
+                'fields' => [
+
+                    'field_id' => [
+                        'type' => 'select2',
+                        'title' => __( 'Select 2', 'my-domain' ),
+                        'description' => __( 'Replacement for regular select.' ),
+                        'options' => [
+                            'a' => __( 'Option A', 'my-domain' ),
+                            'b' => __( 'Option B', 'my-domain' ),
+                            'c' => __( 'Option C', 'my-domain' ),
+                        ],
+                        'control' => [
+                            'wide' => true,
+                        ],
+                    ],
+
+                    // Other fields...
+                ],
+            ],
+        ];
+    }
+}
+```
+
+***
+
+## Multiple usage
+
+```php
+// Namespace and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        // Other properties...
+
+        $this->tabs = [
+            'tab_id' => [
+                'fields' => [
+
+                    'field_id' => [
+                        'type' => 'select2',
+                        'title' => __( 'Select 2 multiple', 'my-domain' ),
+                        'description' => __( 'Multiple selection.' ),
+                        'options' => [
+                            'a' => __( 'Option A', 'my-domain' ),
+                            'b' => __( 'Option B', 'my-domain' ),
+                            'c' => __( 'Option C', 'my-domain' ),
+                            'd' => __( 'Option D', 'my-domain' ),
+                            'e' => __( 'Option E', 'my-domain' ),
+                        ],
+                        'control' => [
+                            'wide' => true,
+                            'attributes' => [
+                                'placeholder' => __( 'Select an option...', 'my-domain' ),
+                                'multiple' => true,
+                                'data-allow-clear' => 1,
+                            ]
+                        ],
+                    ],
+
+                    // Other fields...
+                ],
+            ],
+        ];
+    }
+}
+```
+
+***
+
+## Remote usage
+
+### Field ID
+
+```php
+// Namespace and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        // Other properties...
+
+        $this->tabs = [
+            'tab_id' => [
+                'fields' => [
+
+                    'field_id' => [
+                        'type' => 'select2',
+                        'title' => __( 'Select 2 remote', 'my-domain' ),
+                        'description' => __( 'Use select 2 with a remote AJAX url. Example searches users.' ),
+                        'control' => [
+                            'wide' => true,
+                            'attributes' => [
+                                'data-ajax' => admin_url( '/admin-ajax.php?action=select2_users' ),
+                            ]
+                        ],
+                    ],
+
+                    // Other fields...
+                ],
+            ],
+        ];
+    }
+}
+```
+
+### Ajax endpoint
+
+You will need to create an ajax endpoint handler in order to provide data to the select2.
+
+Add a similar hook at your `Main.php` file:
+```php
+$this->add_action( 'wp_ajax_select2_users', 'AjaxController@ajax_users' );
+```
+
+And inside your `AjaxController` place a similar code to:
+```php
+/**
+ * @hook wp_ajax_select2_users
+ */
+public function ajax_users()
+{
+    $response = new Response;
+    $response->data = [];
+    try {
+        // Request
+        $request = [
+            'term' => Request::input( 'term' ),
+        ];
+        if ( empty( $request['term'] ) ) {
+            $response->error( 'term', 'Empty search term.' );
+        }
+        if ( $response->passes ) {
+            $response->data = QueryBuilder::create()
+                ->select( 'users.ID as `id`' )
+                ->select( 'users.user_email as `text`' )
+                ->select( 'users.user_login as `username`' )
+                ->from( 'users as users' )
+                ->join( 'usermeta as name', [
+                    [
+                        'key_a' => 'name.user_id',
+                        'key_b' => 'users.ID',
+                    ],
+                    [
+                        'key' => 'name.meta_key',
+                        'operator' => 'IN',
+                        'value' => ['first_name', 'last_name'],
+                    ],
+                ] )
+                ->keywords( $request['term'], ['users.user_login', 'name.meta_value'] )
+                ->group_by( 'users.ID' )
+                ->get( ARRAY_A );
+            $response->success = true;
+        }
+    } catch ( Exception $e ) {
+        Log::error( $e );
+    }
+    $response->json();
+}
+```
+**NOTE:** The example above uses the `QueryBuilder` module class to query the database with the provided search term. Select2 needs to recieve at least an `id` and a `text` field on every results row.
+
+#### Adding pagination
+
+Change the response data structure to like this:
+```php
+/**
+ * @hook wp_ajax_select2_users
+ */
+public function ajax_users()
+{
+    $response = new Response;
+    $response->data = [];
+    try {
+        // Request
+        $request = [
+            'term' => Request::input( 'term' ),
+            'page' => Request::input( 'page', 1 ),
+            'limit' => 10,
+        ];
+        // Some validations...
+        if ( $response->passes ) {
+            $response->data['results'] = QueryBuilder::create()
+                // 
+                ->limit( $request['limit'] )
+                ->offset( $request['limit'] * ( $request['page'] - 1 ) )
+                ->get( ARRAY_A );
+            $response->data['pagination'] = count( $response->data['results'] ) === $request['limit'];
+            $response->success = true;
+        }
+    } catch ( Exception $e ) {
+        Log::error( $e );
+    }
+    $response->json();
+}
+```
+
