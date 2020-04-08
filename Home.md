@@ -16,6 +16,7 @@ The add-on will allow you to maintain and generate settings pages from custom se
     * [Checkbox](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Checkbox)
     * [Radio](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio)
     * [Select](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select)
+    * [Select2](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2)
     * [Choose](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose)
     * [Datepicker](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker)
     * [Pages](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages)
