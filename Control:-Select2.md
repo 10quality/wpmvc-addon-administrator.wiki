@@ -272,3 +272,100 @@ public function ajax_users()
 }
 ```
 
+### Format results
+
+#### Via Javascript
+
+You can format and change the way results are presented by adding a custom `window` (global) JS function and a custom HTML template.
+
+Create a JS script in your assets, something like this:
+```javascript
+function format_user_results( row ) {
+    if ( row.loading ) {
+        return row.text;
+    }
+    var $template = jQuery( jQuery( '#select2-user' ).html() );
+    for ( var prop in row ) {
+        $template.find( '*[role="' + prop + '"]' ).html( row[prop] );
+    }
+    return $template;
+}
+```
+
+Add the compiled script to your `auto-enqueue` configuration, like this:
+```php
+return [
+    // Other settings...
+    'autoenqueue' => [
+        'enabled'       => true,
+        'assets'        => [
+            [
+                'asset' => 'js/admin.js',
+                'id' => 'admin-settings',
+                'dep' => ['jquery'],
+                'footer' => true,
+                'is_admin' => true,
+                'enqueue' => false,
+            ]
+        ],
+    ],
+];
+```
+
+Enqueue the file using method `enqueue()` inside your settings model:
+```php
+public function enqueue()
+{
+    wp_enqueue_script( 'admin-settings' );
+}
+```
+
+Add a template view at the footer of the settings page, like this at `Main.php`:
+```php
+$this->add_action( 'administrator_footer_{model id}', 'view@view.key' );
+```
+And with a view that look like this:
+```html
+<script id="select2-user" type="text/template">
+    <div class="select2-result-user clearfix">
+        <div class="user-email"><strong role="text"></strong></div>
+        <div class="user-details"><small role="username"></small></div>
+    </div>
+</script>
+```
+
+Finally, indicate the name of the global function at the control options of the field:
+```php
+// Namespace and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        // Other properties...
+
+        $this->tabs = [
+            'tab_id' => [
+                'fields' => [
+
+                    'field_id' => [
+                        'type' => 'select2',
+                        'title' => __( 'Select 2 remote', 'my-domain' ),
+                        'control' => [
+                            'wide' => true,
+                            'attributes' => [
+                                'data-ajax' => admin_url( '/admin-ajax.php?action=select2_users' ),
+                                'data-template-results' => 'format_user_results',
+                            ]
+                        ],
+                    ],
+
+                    // Other fields...
+                ],
+            ],
+        ];
+    }
+}
+```
