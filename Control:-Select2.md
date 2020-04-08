@@ -8,6 +8,9 @@ Control used as a [field type](https://github.com/10quality/wpmvc-addon-administ
  * [Single usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#single-usage)
  * [Multiple usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#multiple-usage)
  * [Remote usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#remote-usage)
+ * [Format results](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#format-results)
+    * [Via HTML parsing](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#via-html-parsing)
+    * [Via Javascript](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#via-javascript)
 
 ## Options
 
@@ -272,9 +275,82 @@ public function ajax_users()
 }
 ```
 
-### Format results
+***
 
-#### Via Javascript
+## Format results
+
+### Via HTML parsing
+
+The addon comes with the global JS function `select2_format_html` that will convert the property `text` of every result's row into HTML. Usage example:
+```php
+// Namespace and use statement...
+
+class Settings extends Model
+{
+    // Class properties...
+
+    protected function init()
+    {
+        // Other properties...
+
+        $this->tabs = [
+            'tab_id' => [
+                'fields' => [
+
+                    'field_id' => [
+                        'type' => 'select2',
+                        'title' => __( 'Select 2 remote', 'my-domain' ),
+                        'control' => [
+                            'wide' => true,
+                            'attributes' => [
+                                'data-ajax' => admin_url( '/admin-ajax.php?action=select2_users' ),
+                                'data-template-results' => 'select2_format_html',
+                            ]
+                        ],
+                    ],
+
+                    // Other fields...
+                ],
+            ],
+        ];
+    }
+}
+```
+
+#### Change the server response
+
+An example on how to change the `text` returned by the response into HTML`:
+
+```php
+/**
+ * @hook wp_ajax_select2_users
+ */
+public function ajax_users()
+{
+    $response = new Response;
+    $response->data = [];
+    try {
+        // ...
+        if ( $response->passes ) {
+            $view_engine = $this->view;
+            $response->data = QueryBuilder::create()
+                // ...
+                ->get( ARRAY_A, function( $row ) use( &$view_engine ) {
+                    $row['text'] = $view_engine->get( 'view.key', $row );
+                    return $row;
+                } );
+            $response->success = true;
+        }
+    } catch ( Exception $e ) {
+        Log::error( $e );
+    }
+    $response->json();
+}
+```
+
+**IMPORTANT:** Take into consideration, sending HTML from the server is slower than doing it [via Javascript](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#via-javascript).
+
+### Via Javascript
 
 You can format and change the way results are presented by adding a custom `window` (global) JS function and a custom HTML template.
 
