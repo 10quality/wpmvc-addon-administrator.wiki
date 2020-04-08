@@ -143,5 +143,6 @@ Click the "Remove" button to remove a repeated item.
 | --- |
 | `input` |
 | `select` |
+| `select2` |
 | `textarea` |
 | `datepicker` |
