@@ -1,13 +1,13 @@
 Control used as a [field type](https://github.com/10quality/wpmvc-addon-administrator/wiki/Tabs-and-fields#field-options) to display a [Select2](https://select2.org/) control (`<select>`).
 
-
+![Select2](https://www.wordpress-mvc.com/wp-content/uploads/2020/04/wpmvc-administrator-wordpress-select2.jpg)
 
 ## Content
 
- * [Options]()
- * [Single usage]()
- * [Multiple usage]()
- * [Remote usage]()
+ * [Options](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#options)
+ * [Single usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#single-usage)
+ * [Multiple usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#multiple-usage)
+ * [Remote usage](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2#remote-usage)
 
 ## Options
 
@@ -93,6 +93,7 @@ class Settings extends Model
 ***
 
 ## Multiple usage
+![Select2](https://www.wordpress-mvc.com/wp-content/uploads/2020/04/wpmvc-administrator-wordpress-select2-multiple.jpg)
 
 ```php
 // Namespace and use statement...
@@ -141,6 +142,7 @@ class Settings extends Model
 ***
 
 ## Remote usage
+![Select2](https://www.wordpress-mvc.com/wp-content/uploads/2020/04/wpmvc-administrator-wordpress-select2-remote.jpg)
 
 ### Field ID
 
