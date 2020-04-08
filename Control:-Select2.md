@@ -275,6 +275,22 @@ public function ajax_users()
 }
 ```
 
+#### Filter initial selection
+
+Once saved, the data stored by the results' row property `id`. If no filter is added, the `id` value will be displayed when the settings page is rendered.
+
+To fix this, use filter `administrator_value_{field_id}` to change what should be displayed instead, for example:
+```php
+/**
+ * @hook administrator_value_{field_id}
+ */
+public function field_id_value( $id )
+{
+    $user = get_user_by( 'id', $id );
+    return $user->user_email;
+}
+```
+
 ***
 
 ## Format results
