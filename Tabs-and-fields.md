@@ -226,6 +226,7 @@ class Settings extends Model
 | `checkbox` | Displays an HTML checkbox `<input[type="checkbox"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Checkbox) |
 | `radio` | Displays an HTML radio group `<input[type="radio"]>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Radio) |
 | `select` | Displays an HTML select `<select>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select) |
+| `select2` | Displays an select2 js component `<select>`. Allows for multiple selection and remote data sources. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2) |
 | `choose` | Displays a choose input (based on images, dashicons or font awesome). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose) |
 | `datepicker` | Displays a datepicker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker) |
 | `pages` | Displays a dropdown with all WordPress pages listed. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages) |
