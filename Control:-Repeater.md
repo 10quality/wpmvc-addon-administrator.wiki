@@ -4,7 +4,7 @@ Controls used as [field types](https://github.com/10quality/wpmvc-addon-administ
 
 **NOTE: Not all field controls are supported with the repeater.**
 
-* [Supported controls]()
+* [Supported controls](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Repeater#supported-controls)
 
 ## Usage
 
