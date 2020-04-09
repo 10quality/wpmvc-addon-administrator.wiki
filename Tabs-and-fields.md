@@ -228,6 +228,8 @@ class Settings extends Model
 | `select` | Displays an HTML select `<select>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select) |
 | `select2` | Displays an select2 js component `<select>`. Allows for multiple selection and remote data sources. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Select2) |
 | `choose` | Displays a choose input (based on images, dashicons or font awesome). | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose) |
+| `switch` | Displays an on/off switch. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Switch) |
+| `colorpicker` | Displays a color picker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Colorpicker) |
 | `datepicker` | Displays a datepicker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker) |
 | `pages` | Displays a dropdown with all WordPress pages listed. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages) |
 | `media` | Calls to Media Uploader / Media library to select media files. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Media) |
