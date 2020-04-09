@@ -4,6 +4,8 @@ Controls used as [field types](https://github.com/10quality/wpmvc-addon-administ
 
 **NOTE: Not all field controls are supported with the repeater.**
 
+* [Supported controls]()
+
 ## Usage
 
 This control doesn't need a specific id, so you can use `uniqid()` as field ID, see an example:
