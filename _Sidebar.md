@@ -14,6 +14,7 @@
     * [Choose](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose)
     * [Switch](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Switch)
     * [Datepicker](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker)
+    * [Datetime picker](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datetime-picker)
     * [Colorpicker](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Colorpicker)
     * [Pages](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages)
     * [Media](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Media)
