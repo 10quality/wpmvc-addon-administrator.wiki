@@ -49,7 +49,7 @@ class Settings extends Model
 
 | Control | Data type | Description |
 | --- | --- | --- |
-| `attributes` | `array` | HTML attributes listed as an array. jQuery UI Datepicker options can be set as a `data` attribute. |
+| `attributes` | `array` | HTML attributes listed as an array. jJS colorpicker options can be set as a `data` attribute. |
 
 ### Supported HTML attributes
 
