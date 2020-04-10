@@ -231,6 +231,7 @@ class Settings extends Model
 | `switch` | Displays an on/off switch. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Switch) |
 | `colorpicker` | Displays a color picker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Colorpicker) |
 | `datepicker` | Displays a datepicker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker) |
+| `datetimepicker` | Displays a datetime picker. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datetime-picker) |
 | `pages` | Displays a dropdown with all WordPress pages listed. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages) |
 | `media` | Calls to Media Uploader / Media library to select media files. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Media) |
 | `textarea` | Displays a HTML textarea`<textarea>`. | [Link](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Textarea) |
