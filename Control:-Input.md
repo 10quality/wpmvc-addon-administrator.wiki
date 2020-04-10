@@ -69,4 +69,5 @@ class Settings extends Model
 | --- | --- | --- |
 | `type` | `string` | Supported input type: `text`, `number`, `email`, `url`, `color`, `range`, `hidden`, `password`, `datetime`, `time`, `datetime-local`, `week` and any other supported by browsers. |
 | `wide` | `bool` | Flag that indicates if the input should display wider or small. |
+| `autocomplete` | `bool` | HTML autocomplete option. Default: `false`  |
 | `attributes` | `array` | HTML attributes listed as an array. |
