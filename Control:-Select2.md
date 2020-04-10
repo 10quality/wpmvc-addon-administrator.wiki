@@ -21,7 +21,7 @@ Control used as a [field type](https://github.com/10quality/wpmvc-addon-administ
 | `wide` | `bool` | Flag that indicates if the input should display wider or small. Default: `false` |
 | `add_empty` | `bool` | Flag that indicates if an empty option should be added. Default: `false` |
 | `empty_label` | `string` | Empty option label. Default: `` |
-| `attributes` | `array` | HTML attributes listed as an array. jQuery UI Datepicker options can be set as a `data` attribute. |
+| `attributes` | `array` | HTML attributes listed as an array. Select2 JS options can be set as a `data` attribute. |
 
 ### Supported HTML attributes
 
@@ -44,7 +44,6 @@ Control used as a [field type](https://github.com/10quality/wpmvc-addon-administ
 | `data-ajax-cache` | `int` | See select2 [ajax options](https://select2.org/data-sources/ajax). Default: `` |
 | `data-ajax-request` | `string` | Name of a `window` JS function that will process the request sent to the server. See select2 [ajax options](https://select2.org/data-sources/ajax) `ajax.data`. Default: *Custom addon function* |
 | `data-ajax-results` | `string` | Name of a `window` JS function that will process the results received from the server. See select2 [ajax options](https://select2.org/data-sources/ajax) `ajax.processResults`. Default: *Custom addon function* |
-ustom addon function* |
 | `data-template-results` | `string` | Name of a `window` JS function that will format the results. See select2 [configuration options](https://select2.org/configuration/options-api) `templateResult`. Default: `` |
 | `data-template-selection` | `string` | Name of a `window` JS function that will format the selection. See select2 [configuration options](https://select2.org/configuration/options-api) `templateSelection`. Default: `` |
 | `data-sorter` | `string` | Name of a `window` JS function that will sort results. See select2 [configuration options](https://select2.org/configuration/options-api) `sorter`. Default: `` |
