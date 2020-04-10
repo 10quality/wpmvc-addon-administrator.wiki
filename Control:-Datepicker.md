@@ -51,4 +51,5 @@ class Settings extends Model
 
 | Control | Data type | Description |
 | --- | --- | --- |
+| `autocomplete` | `bool` | HTML autocomplete option. Default: `false`  |
 | `attributes` | `array` | HTML attributes listed as an array. jQuery UI Datepicker options can be set as a `data` attribute. |
