@@ -21,6 +21,7 @@ The add-on will allow you to maintain and generate settings pages from custom se
     * [Choose](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Choose)
     * [Colorpicker](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Colorpicker)
     * [Datepicker](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datepicker)
+    * [Datetime picker](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Datetime-picker)
     * [Pages](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Pages)
     * [Media](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Media)
     * [Textarea](https://github.com/10quality/wpmvc-addon-administrator/wiki/Control:-Textarea)
