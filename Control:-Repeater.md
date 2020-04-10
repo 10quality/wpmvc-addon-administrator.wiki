@@ -150,3 +150,4 @@ Click the "Remove" button to remove a repeated item.
 | `switch` |
 | `colorpicker` |
 | `datepicker` |
+| `datetimepicker` |
