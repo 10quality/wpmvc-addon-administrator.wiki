@@ -151,4 +151,4 @@ Click the "Remove" button to remove a repeated item.
 | `colorpicker` |
 | `datepicker` |
 | `datetimepicker` |
-| `media` (does not support *multiple* option) |
+| `media` |
