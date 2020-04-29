@@ -100,7 +100,7 @@ Enqueue additional scripts or styles inside the `enqueue()` method to load them 
 class Settings extends Model
 {
     // Class properties and methods...
-    protected function enqueue()
+    public function enqueue()
     {
         wp_enqueue_script(
             'my-custom-settings',
